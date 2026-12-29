@@ -31,9 +31,9 @@
     "version": "1.0.0-release",
     "architecture": "amd64",
     "section": "web/browsers",
-    "size": 89703,
-    "installed_size": 86339,
-    "sha256": "644744a1dc04bd2f2188433cb9d0320444dd6cf46c6a1ab13ffa52fb56e327d5",
+    "size": 89659,
+    "installed_size": 86295,
+    "sha256": "43e8858a48546996ad26d73a79a10e1ce41929077203c23e0fe8b31e78d98bd5",
     "file": "krypton-browser.deb",
     "summary": "Quantum Sandboxed Web Browser with Google Search Engine & Tab Manager",
     "maintainer": "Krypton Maintainers <packages@krypton-os.org>"

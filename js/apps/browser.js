@@ -1316,7 +1316,7 @@ function promptGoogleBrowserAuth(onSuccess) {
             Connect your Google account for user identity across KryptonOS:
         </div>
         <input type="email" id="g-browser-email" value="" placeholder="name@gmail.com" style="width: 100%; padding: 8px 12px; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 13px; font-family: inherit;">
-        <input type="text" id="g-browser-name" value="CreatorPoints" placeholder="Display Name" style="width: 100%; padding: 8px 12px; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 13px; font-family: inherit;">
+        <input type="text" id="g-browser-name" value="" placeholder="Display Name" style="width: 100%; padding: 8px 12px; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 13px; font-family: inherit;">
         <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px;">
             <button id="g-browser-cancel" style="padding: 6px 14px; background: #edf2f7; border: 1px solid #cbd5e0; border-radius: 6px; cursor: pointer; font-size: 12px;">Cancel</button>
             <button id="g-browser-confirm" style="padding: 6px 16px; background: #4285F4; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 12px;">Sign in</button>

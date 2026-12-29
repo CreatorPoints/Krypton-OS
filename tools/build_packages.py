@@ -10,8 +10,8 @@ import json
 import hashlib
 from pathlib import Path
 
-REPO_ROOT = OS_ROOT.parent / "Krypton-Repo"
 OS_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = OS_ROOT.parent / "Krypton-Repo"
 
 def get_file_content(path: Path) -> str:
     alt_path = OS_ROOT / "js" / "apps" / path.name
